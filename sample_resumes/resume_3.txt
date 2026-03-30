@@ -1,0 +1,4 @@
+Rahul Mehta
+Experience: 4 years in data engineering.
+Skills: Python, SQL, AWS, Docker, Spark.
+Education: BE Computer Engineering.

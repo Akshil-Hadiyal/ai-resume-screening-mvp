@@ -1,0 +1,2 @@
+Data Analyst
+We are looking for a Data Analyst with 2+ years experience. Required skills: Python, SQL, Pandas, data visualization (Matplotlib or Seaborn), experience with ETL and basic statistics. Nice to have: AWS, Docker.

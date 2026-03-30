@@ -1,0 +1,4 @@
+Amit Patel
+Experience: 3 years as Data Analyst at XYZ.
+Skills: Python, SQL, Pandas, Matplotlib, Excel.
+Education: BSc Statistics.
